@@ -1,0 +1,40 @@
+.nav_bar {
+	position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+	background-color: lightskyblue;
+	width: 100%;
+	z-index: 1000;
+}
+
+.logo img {
+  width: 75px;
+  height: 75px;
+  display: block;
+}
+
+.nav_links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav_item{
+  border: 2px solid transparent;
+  background-color: whitesmoke;
+  font-size: 1rem;
+  font-weight: 500;
+	color: #333;
+	padding: 10px 15px;
+  margin: 10px;
+  border-radius: 15px;
+  transition: color 0.3s ease;
+  transition: background-color 0.3s ease;
+}
+
+.nav_item:hover {
+  color: whitesmoke;
+  background-color: #333;
+  border: 2px solid whitesmoke;
+  cursor: pointer;
+}

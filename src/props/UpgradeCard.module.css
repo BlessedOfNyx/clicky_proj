@@ -1,0 +1,60 @@
+.upgrade_container{
+	display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  border-radius: 10px;
+  padding: 15px;
+  width: 125px;
+  height: 150px;
+  gap: 20px;
+	transition: transform 0.2s;
+	overflow: hidden;
+  
+}
+
+.upgrade_container:hover{
+	transform: scale(1.05);
+  cursor: pointer;
+}
+
+.upgrade_count{
+  display: flex;
+  font-size: 1.3rem;
+  justify-content: center;
+  align-items: center;
+  color: whitesmoke;
+
+}
+
+.separation{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.upgrade_desc{
+  color: #666;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+.upgrade_name{
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: rgb(255, 255, 255);
+}
+.upgrade_cost{
+  font-size: 1.25rem;
+  color: greenyellow;
+  font-weight: bold;
+	margin-bottom: 10px;
+}
+.upgrade_tps{
+  color: rgb(255, 255, 255);
+}
+
+.popup{
+  position: relative;
+}
